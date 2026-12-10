@@ -14,7 +14,8 @@
     ui: "docs/ui.md",
     plugins: "docs/plugins.md",
     parental: "docs/parental-controls.md",
-    performance: "docs/performance.md"
+    performance: "docs/performance.md",
+    kweb: "docs/kweb-status.md"
   };
 
   var out = document.getElementById("doc");
