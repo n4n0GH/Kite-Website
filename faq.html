@@ -43,15 +43,18 @@
       <p>
         Kite's own web engine, written in Rust and built on <a href="https://servo.org">Servo</a>.
         Since Kite 1.0.0 it comes with Kite beside QtWebEngine, as an experiment, and is off
-        unless you turn it on in Settings → Browsing. A single tab can be switched from the
+        unless you turn it on in Settings → Web Engine. A single tab can be switched from the
         command palette ("Switch this tab's engine"), and the address bar shows which engine
         has the page.
       </p>
       <p>
         It takes Kite's settings, content blocking, extensions' content scripts, plugins,
         private windows and container tabs, and has its own PDF viewer, WebGL, media controls
-        and developer tools. Saved logins, spell checking, WebRTC and printing aren't there yet,
-        and some sites refuse it or show it wrongly. QtWebEngine stays the default.
+        and developer tools. Since Kite 1.1.9 it also has saved logins, spell checking,
+        printing, video calls (WebRTC), protected video (Widevine, downloaded if you say so)
+        and extensions that block requests, such as uBlock Origin. Push messages, passkeys and
+        picture-in-picture aren't there yet, and some sites refuse it or show it wrongly.
+        QtWebEngine stays the default.
       </p>
       <p>
         Its developer tools are Kite's own and have something for web design (since 1.0.2):
