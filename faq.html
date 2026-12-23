@@ -52,8 +52,9 @@
         private windows and container tabs, and has its own PDF viewer, WebGL, media controls
         and developer tools. Since Kite 1.1.9 it also has saved logins, spell checking,
         printing, video calls (WebRTC), protected video (Widevine, downloaded if you say so)
-        and extensions that block requests, such as uBlock Origin. Push messages, passkeys and
-        picture-in-picture aren't there yet, and some sites refuse it or show it wrongly.
+        and extensions that block requests, such as uBlock Origin, and since 1.1.10
+        picture-in-picture, game controllers and text to speech. Push messages and passkeys
+        aren't there yet, and some sites refuse it or show it wrongly.
         QtWebEngine stays the default.
       </p>
       <p>
@@ -480,8 +481,9 @@ No. Kite is Linux only.
     <details>
       <summary>Picture-in-picture doesn't work on some videos.</summary>
       <div class="answer">
-      Kite brings its own picture-in-picture, since QtWebEngine has none. It doesn't work for
-      videos inside frames, and sites can't start it themselves.
+      In QtWebEngine's pages Kite brings its own picture-in-picture, since QtWebEngine has
+      none. It doesn't work for videos inside frames, and sites can't start it themselves. In
+      kweb's pages both work (since Kite 1.1.10).
       </div>
     </details>
   </div>
